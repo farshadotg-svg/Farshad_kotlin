@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@drawable/widget_bg" android:orientation="vertical"
+    android:padding="8dp" android:layoutDirection="rtl">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center_vertical" android:orientation="horizontal">
+        <TextView android:id="@+id/widgetOpen" android:layout_width="42dp" android:layout_height="42dp"
+            android:background="@drawable/widget_circle" android:gravity="center"
+            android:text="F" android:textColor="#F4D48F" android:textSize="20sp" android:textStyle="bold" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_marginStart="8dp" android:layout_weight="1" android:orientation="vertical">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ویجت هوشمند فرشاد" android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="هوشمند" android:textColor="#F4D48F" android:textSize="11sp" />
+        </LinearLayout>
+        <TextView android:id="@+id/widgetAdd" android:layout_width="38dp" android:layout_height="38dp"
+            android:background="@drawable/widget_circle" android:gravity="center"
+            android:text="+" android:textColor="#F4D48F" android:textSize="24sp" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:orientation="horizontal">
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:background="@drawable/widget_card" android:gravity="center" android:orientation="vertical" android:padding="7dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="کارکرد امروز" android:textColor="#CFC7E8" android:textSize="11sp" />
+            <TextView android:id="@+id/widgetGross" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#FFFFFF" android:textSize="13sp" android:textStyle="bold" />
+        </LinearLayout>
+        <Space android:layout_width="8dp" android:layout_height="1dp" />
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+            android:background="@drawable/widget_card" android:gravity="center" android:orientation="vertical" android:padding="7dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="سهم یک‌سوم" android:textColor="#CFC7E8" android:textSize="11sp" />
+            <TextView android:id="@+id/widgetShare" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:textColor="#F4D48F" android:textSize="13sp" android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:id="@+id/widgetGoalText" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="8dp" android:text="هدف امروز  0٪" android:textColor="#CFC7E8" android:textSize="11sp" />
+    <ProgressBar android:id="@+id/widgetGoal" style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="match_parent" android:layout_height="8dp" android:max="100" android:progress="0" />
+    <TextView android:id="@+id/widgetNext" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="6dp" android:ellipsize="end" android:maxLines="1"
+        android:text="" android:textColor="#CFC7E8" android:textSize="12sp" />
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_marginTop="6dp" android:layout_weight="1">
+        <ListView android:id="@+id/widgetList" android:layout_width="match_parent" android:layout_height="match_parent"
+            android:divider="@android:color/transparent" android:dividerHeight="6dp" />
+        <TextView android:id="@+id/widgetEmpty" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:text="سرویسی در ویجت نیست؛ با + اضافه کن"
+            android:textColor="#CFC7E8" android:textSize="12sp" />
+    </FrameLayout>
+    <TextView android:id="@+id/widgetCounter" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:gravity="center" android:text="0/0" android:textColor="#F4D48F" android:textSize="12sp" />
+</LinearLayout>
